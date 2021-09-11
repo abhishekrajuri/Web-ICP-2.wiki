@@ -1,4 +1,8 @@
 Welcome to the Web-ICP-2 wiki!
+
+Video Link:
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f76a58da-fffd-42d0-8a89-ad9b0051e939
+
 This ICP consists of three different tasks to be executed.
 # HTML TASK:
 * The first question is to use HTML tags on a web page. In this task, I used many text-related tags such as paragraph, header, and the distinction between ordered and unordered lists, as well as the span tag to change the color of the text and the div tag to divide the web page into blocks, as shown in the screenshot below:
